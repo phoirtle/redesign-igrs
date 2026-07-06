@@ -1,0 +1,79 @@
+@import url('https://api.fontshare.com/v2/css?f[]=general-sans@200,300,400,500,600,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'General Sans', ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --color-primary-dark: #01488B;
+  --color-primary-light: #0093CB;
+  --color-primary-green: #01488B;
+
+  --color-rating-su: #00C950;
+  --color-rating-su-light: #86D992;
+  --color-rating-su-bg: #E0FFE4;
+
+  --color-rating-3: #01488B;
+  --color-rating-3-light: #0093CB;
+  --color-rating-3-bg: #91E1FF;
+
+  --color-rating-7: #ECBE24;
+  --color-rating-7-light: #FFD033;
+  --color-rating-7-bg: #FFEAA3;
+
+  --color-rating-13: #ED8132;
+  --color-rating-13-light: #FF9B42; /* Estimated */
+  --color-rating-13-bg: #FFD5B8; /* Estimated */
+
+  --color-rating-18: #A5120D;
+  --color-rating-18-light: #ED261C;
+  --color-rating-18-bg: #FFCECC;
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .transform-style-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: #f6fff6;
+  color: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+@layer utilities {
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    zoom: 90%;
+    -moz-transform: scale(0.9);     
+    -moz-transform-origin: top center; 
+  }
+}
